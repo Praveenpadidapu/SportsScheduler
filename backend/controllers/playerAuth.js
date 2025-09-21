@@ -1,4 +1,6 @@
-const { Player } = require("../models/playerModel");
+// const { player } = require("../models/playerModel");
+const Player = require("../models/playerModel"); // no curly braces
+
 const bcrypt = require("bcryptjs");
 const JWT = require("jsonwebtoken");
 require("dotenv").config();

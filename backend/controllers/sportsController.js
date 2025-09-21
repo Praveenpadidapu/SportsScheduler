@@ -1,4 +1,4 @@
-const Sport = require("../models/sport");
+const Sport = require("../models/sportsModel");
 
 exports.createSport = async (req, res) => {
   const { name } = req.body;

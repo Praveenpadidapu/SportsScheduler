@@ -124,7 +124,7 @@ const Register = () => {
       </div>
 
       <div className="register-image">
-        <img src={cricket} alt="cricket" />
+        {/* <img src={cricket} alt="cricket" /> */}
       </div>
     </div>
   );

@@ -130,7 +130,7 @@ export default function PlayerDashboard() {
       );
     }
     return (
-      <Box>
+      <Box sx={{ width: '90%', maxWidth: 1200, minHeight: 600, mx: 'auto', p: 3 }}>
         <Typography variant="h6" gutterBottom>Available Sessions</Typography>
         <Grid container spacing={2}>
           {sessions.length===0 && <Typography>No sessions available.</Typography>}
@@ -174,7 +174,7 @@ export default function PlayerDashboard() {
   };
 
   return (
-    <Box sx={{ display:'flex' }}>
+    <Box sx={{ width: '200%', maxWidth: 1200, minHeight: 400, mx: 'auto', p: 3 }}>
       <AppBar position="fixed" sx={{ zIndex:t=>t.zIndex.drawer+1 }}>
         <Toolbar><Typography>Player Dashboard</Typography></Toolbar>
       </AppBar>

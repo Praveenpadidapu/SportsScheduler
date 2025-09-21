@@ -1,4 +1,4 @@
-const Session = require("../models/session");
+const Session = require("../models/sessionsModel");
 
 exports.createSession = async (req, res) => {
   const { sport, team1, team2, additionalPlayers, date, time, venue, createdBy } = req.body;
