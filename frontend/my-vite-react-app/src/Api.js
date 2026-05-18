@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: 'http://localhost:5000/api/v1/authentication',
+  baseURL: `${import.meta.env.VITE_API_URL}/api/v1/authentication`,
 });
 api.interceptors.request.use(cfg => {
   const token = localStorage.getItem('authToken');

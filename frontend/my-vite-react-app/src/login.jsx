@@ -24,7 +24,7 @@ const Login = () => {
 
     const userType = isAdmin ? 'admin' : 'player'; 
     try {
-      const apiUrl = 'http://localhost:5000/api/v1/authentication';
+      const apiUrl = `${import.meta.env.VITE_API_URL}/api/v1/authentication`;
       const url = `${apiUrl}/${userType}/${userType}Login`;
 
       const response = await axios.post(url, formData);

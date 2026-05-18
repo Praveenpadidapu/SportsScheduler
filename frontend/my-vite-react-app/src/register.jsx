@@ -33,7 +33,7 @@ const Register = () => {
     const userType = isAdmin ? 'admin' : 'player';
 
     try {
-      const apiUrl = 'http://localhost:5000/api/v1/authentication';
+      const apiUrl = `${import.meta.env.VITE_API_URL}/api/v1/authentication`;
       const url = `${apiUrl}/${userType}/${userType}Register`;
 
      
@@ -41,7 +41,9 @@ const Register = () => {
       alert(response.data.message); 
       navigate('/login'); 
     } catch (error) {
-      alert('An error occurred during registration. Please try again.');
+      const errorMessage = error.response?.data?.message || error.message || 'An error occurred during registration. Please try again.';
+      console.error('Registration error:', error);
+      alert(errorMessage);
     }
   };
 
